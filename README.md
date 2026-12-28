@@ -34,6 +34,7 @@ Rotary encoder:
 | A2 (D16)                | SW          |
 | VCC                     | VCC         |
 | GND                     | GND         |
+
 Keyboard layout for reference:
 ```
 1  2  3
