@@ -25,6 +25,7 @@ Wiring of the keypad:
 | D7                       | COLUMN 1    |
 | D8                       | COLUMN 2    |
 | D9                       | COLUMN 3    |
+
 Rotary encoder:
 
 | Arduni pro micro's pins | Encoder pin |
