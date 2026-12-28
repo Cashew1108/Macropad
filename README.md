@@ -44,3 +44,6 @@ Keyboard layout for reference:
 *  0  #
 ```
 ***
+### Final end result:
+
+  <img width="500" height="663" alt="image" src="https://github.com/user-attachments/assets/dc00c1e6-6ec5-4066-af04-2fb65543541e" />
